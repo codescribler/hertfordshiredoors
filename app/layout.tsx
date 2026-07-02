@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Fraunces, Outfit } from "next/font/google";
 import "./globals.css";
+import { Nav } from "@/components/layout/Nav";
+import { Footer } from "@/components/layout/Footer";
+import { JsonLd, localBusinessJsonLd } from "@/lib/schema";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -24,7 +27,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en-GB" className={`${fraunces.variable} ${outfit.variable}`}>
       <body>
         <div className="grain" aria-hidden="true" />
-        {children}
+        <JsonLd data={localBusinessJsonLd()} />
+        <Nav />
+        <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );
