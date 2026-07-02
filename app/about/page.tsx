@@ -23,10 +23,19 @@ export default function AboutPage() {
               <p key={j} className="mt-5 text-cream-dim">{p}</p>
             ))}
             {s.bullets && (
-              <ul className="mt-5 list-none space-y-2">
-                {s.bullets.map((b) => (
-                  <li key={b} className="flex gap-3 text-cream-dim"><span className="text-brass">—</span>{b}</li>
-                ))}
+              <ul className="mt-5 list-none space-y-3">
+                {s.bullets.map((b) => {
+                  const item = typeof b === "string" ? { title: null, body: b } : b;
+                  return (
+                    <li key={item.body} className="flex gap-3 text-cream-dim">
+                      <span className="text-brass">—</span>
+                      <span>
+                        {item.title && <strong className="font-medium text-cream">{item.title}. </strong>}
+                        {item.body}
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
             )}
           </Reveal>

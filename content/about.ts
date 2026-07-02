@@ -8,7 +8,6 @@ export const ABOUT: { lede: string; sections: ContentSection[] } = {
     {
       heading: "Buying a new front door shouldn't be stressful",
       paragraphs: [
-        "You've probably looked at a few door companies already. And if you're anything like most of our customers, you've found the whole thing overwhelming — hundreds of styles, confusing jargon, and salespeople who care more about hitting their targets than helping you find the right door.",
         "That's exactly why Hertfordshire Doors exists.",
       ],
     },
@@ -23,9 +22,9 @@ export const ABOUT: { lede: string; sections: ContentSection[] } = {
       heading: "A personal service from start to finish",
       paragraphs: [],
       bullets: [
-        "Honest, Expert Advice: We help you navigate the options and find a door you love — without the jargon or the hard sell.",
-        "Professional Site Survey: No guesswork. Our experienced team measures everything properly so your door fits perfectly first time.",
-        "Expert Fitting: Our fitters are highly recommended professionals who treat your home with respect and leave everything spotless.",
+        { title: "Honest, Expert Advice", body: "We help you navigate the options and find a door you love — without the jargon or the hard sell." },
+        { title: "Professional Site Survey", body: "No guesswork. Our experienced team measures everything properly so your door fits perfectly first time." },
+        { title: "Expert Fitting", body: "Our fitters are highly recommended professionals who treat your home with respect and leave everything spotless." },
       ],
     },
   ],
