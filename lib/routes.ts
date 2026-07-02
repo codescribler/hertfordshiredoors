@@ -24,6 +24,13 @@ export const ROUTES: RouteEntry[] = [
       "Beautiful, secure composite doors supplied and fitted across Hertfordshire and Hemel Hempstead — front, back, french and patio doors. Design yours online today.",
     h1: "Composite doors you'll be proud of",
   },
+  {
+    path: "/about/",
+    title: "About Us | Composite Door Specialists | Hertfordshire Doors",
+    description:
+      "Hertfordshire Doors supplies and fits secure, stylish composite doors across Hertfordshire and Hemel Hempstead. Honest advice, fair prices, no pushy sales.",
+    h1: "You deserve a front door you're proud of — without the pushy sales",
+  },
 ];
 
 export function routeMeta(path: string): Metadata {
