@@ -86,6 +86,13 @@ export const ROUTES: RouteEntry[] = [
     description: "Enhance your home's entrance with our front doors in Watford. Hertfordshire Doors offers quality doors from top brands.",
     h1: "Front Doors in Watford",
   },
+  {
+    path: "/gallery/",
+    title: "Door Gallery | Recent Installations Across Hertfordshire | Hertfordshire Doors",
+    description:
+      "Unleash your creativity with a front door from Hertfordshire Doors. Transform your home with some of the best options in doors.",
+    h1: "Doors we've recently fitted",
+  },
 ];
 
 export function routeMeta(path: string): Metadata {
