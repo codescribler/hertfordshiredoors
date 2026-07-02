@@ -21,7 +21,7 @@ export function Hero() {
       <div className="relative mx-auto w-full max-w-[1280px] px-[clamp(20px,5vw,56px)] pt-40 pb-24">
         <Reveal immediate><Eyebrow light>Hertfordshire &amp; Hemel Hempstead · Est. for over a decade</Eyebrow></Reveal>
         <h1 className="mt-5 font-display font-light leading-[1.02] tracking-[-0.01em] text-[clamp(2.6rem,6.5vw,5rem)]">
-          <Reveal immediate delay={0.05}><span>Composite doors</span></Reveal>
+          <Reveal immediate delay={0.05}><span>{"Composite doors "}</span></Reveal>
           <Reveal immediate delay={0.18}><span>you&apos;ll be <em className="font-normal text-brass">proud</em> of</span></Reveal>
         </h1>
         <Reveal immediate delay={0.32}>
