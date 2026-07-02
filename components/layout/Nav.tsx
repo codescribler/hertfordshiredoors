@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { usePathname } from "next/navigation";
 import { SITE } from "@/lib/site";
 import { Button } from "@/components/ui/Button";
 
@@ -17,7 +16,6 @@ const LINKS = [
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const pathname = usePathname();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -25,8 +23,6 @@ export function Nav() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-
-  useEffect(() => setOpen(false), [pathname]);
 
   return (
     <header
@@ -50,7 +46,7 @@ export function Nav() {
         } lg:flex lg:gap-[34px]`}
       >
         {LINKS.map((l) => (
-          <Link key={l.href} href={l.href} className="text-[14.5px] tracking-[0.02em] text-cream-dim transition-colors hover:text-cream max-lg:text-2xl">
+          <Link key={l.href} href={l.href} className="text-[14.5px] tracking-[0.02em] text-cream-dim transition-colors hover:text-cream max-lg:text-2xl" onClick={() => setOpen(false)}>
             {l.label}
           </Link>
         ))}
