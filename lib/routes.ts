@@ -17,6 +17,13 @@ export const ROUTES: RouteEntry[] = [
     h1: "Thank you",
     noindex: true,
   },
+  {
+    path: "/",
+    title: "Composite Front Doors Hertfordshire | Supplied & Fitted | Hertfordshire Doors",
+    description:
+      "Beautiful, secure composite doors supplied and fitted across Hertfordshire and Hemel Hempstead — front, back, french and patio doors. Design yours online today.",
+    h1: "Composite doors you'll be proud of",
+  },
 ];
 
 export function routeMeta(path: string): Metadata {
