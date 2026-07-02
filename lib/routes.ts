@@ -9,7 +9,15 @@ export type RouteEntry = {
   noindex?: boolean;
 };
 
-export const ROUTES: RouteEntry[] = [];
+export const ROUTES: RouteEntry[] = [
+  {
+    path: "/thank-you/",
+    title: "Thank You | Hertfordshire Doors",
+    description: "Thank you for contacting Hertfordshire Doors. We'll be in touch shortly.",
+    h1: "Thank you",
+    noindex: true,
+  },
+];
 
 export function routeMeta(path: string): Metadata {
   const r = ROUTES.find((x) => x.path === path);
