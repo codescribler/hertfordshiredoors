@@ -23,13 +23,15 @@ export const tring: LocationContent = {
       heading: "Exceptional Security Features",
       paragraphs: [
         "Break-ins often target the front door. Our composite doors are virtually impenetrable. Each door features:",
-        "Unlike traditional timber doors that can weaken over time, our composite doors maintain their strength year after year. Your family deserves this peace of mind.",
       ],
       bullets: [
         "48mm solid timber core — significantly stronger than standard doors",
         "Multi-point locking systems with anti-snap cylinders",
         "Steel reinforcement in critical areas",
         "Tested to meet PAS 24 security standards",
+      ],
+      afterBullets: [
+        "Unlike traditional timber doors that can weaken over time, our composite doors maintain their strength year after year. Your family deserves this peace of mind.",
       ],
     },
     {
@@ -42,7 +44,6 @@ export const tring: LocationContent = {
       heading: "Stunning Designs for Every Tring Home",
       paragraphs: [
         "Your door should reflect your personal style. Browse our extensive range:",
-        "Each door is customizable with your choice of hardware in chrome, gold, black, or white finishes.",
       ],
       bullets: [
         "Classic designs with Georgian and Victorian influences",
@@ -50,6 +51,9 @@ export const tring: LocationContent = {
         "Traditional country looks for period properties",
         "Over 20 colour options with realistic woodgrain textures",
         "Decorative glass patterns with various privacy levels",
+      ],
+      afterBullets: [
+        "Each door is customizable with your choice of hardware in chrome, gold, black, or white finishes.",
       ],
     },
   ],

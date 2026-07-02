@@ -57,6 +57,9 @@ export default async function LocationPage({ params }: { params: Promise<{ locat
                 })}
               </ul>
             )}
+            {s.afterBullets?.map((p, j) => (
+              <p key={`ab-${j}`} className="mt-5 text-cream-dim">{p}</p>
+            ))}
           </Reveal>
         ))}
       </div>
