@@ -31,6 +31,13 @@ export const ROUTES: RouteEntry[] = [
       "Hertfordshire Doors supplies and fits secure, stylish composite doors across Hertfordshire and Hemel Hempstead. Honest advice, fair prices, no pushy sales.",
     h1: "You deserve a front door you're proud of — without the pushy sales",
   },
+  {
+    path: "/contact-us/",
+    title: "Contact Us | Composite Doors in Hertfordshire | Hertfordshire Doors",
+    description:
+      "Contact Hertfordshire Doors in Bovingdon. Call us on 07786 556885, email hello@hertfordshiredoors.co.uk, or send a message about your new door.",
+    h1: "Let's talk",
+  },
 ];
 
 export function routeMeta(path: string): Metadata {
