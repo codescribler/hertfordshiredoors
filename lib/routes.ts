@@ -38,6 +38,54 @@ export const ROUTES: RouteEntry[] = [
       "Contact Hertfordshire Doors in Bovingdon. Call us on 07786 556885, email hello@hertfordshiredoors.co.uk, or send a message about your new door.",
     h1: "Let's talk",
   },
+  {
+    path: "/locations/",
+    title: "Areas We Cover | Door Fitting Across Hertfordshire | Hertfordshire Doors",
+    description: "Hertfordshire Doors serves Tring, Aylesbury, Bovingdon, St Albans, Berkhamsted, Watford and Hemel Hempstead.",
+    h1: "Serving Hertfordshire one door at a time",
+  },
+  {
+    path: "/composite-front-doors-tring/",
+    title: "Composite Front Doors Tring | Supplied & Fitted | Hertfordshire Doors",
+    description: "Looking for composite front doors in Tring? Hertfordshire Doors offers high-quality, secure, and stylish replacement doors.",
+    h1: "Composite Front Doors in Tring",
+  },
+  {
+    path: "/composite-front-doors-aylesbury/",
+    title: "Composite Front Doors Aylesbury | Supplied & Fitted | Hertfordshire Doors",
+    description: "Get high-quality composite front doors in Aylesbury. Reliable front door replacement and suppliers from Hertfordshire Doors.",
+    h1: "Composite Front Doors in Aylesbury",
+  },
+  {
+    path: "/composite-front-doors-bovingdon/",
+    title: "Composite Front Doors Bovingdon | Supplied & Fitted | Hertfordshire Doors",
+    description: "Find premium composite front doors in Bovingdon. Trusted front door suppliers and replacements from Hertfordshire Doors.",
+    h1: "Composite Front Doors in Bovingdon",
+  },
+  {
+    path: "/composite-front-doors-st-albans/",
+    title: "Composite Front Doors St Albans | Supplied & Fitted | Hertfordshire Doors",
+    description: "Explore our exquisite collection of composite and front doors in St Albans from Hertfordshire Doors.",
+    h1: "Composite Front Doors in St Albans",
+  },
+  {
+    path: "/composite-front-doors-hempstead/",
+    title: "Front Doors Hemel Hempstead | Composite Door Specialists | Hertfordshire Doors",
+    description: "Discover our premium selection of composite and front doors in Hemel Hempstead. Hertfordshire Doors supplies and fits secure, stylish doors.",
+    h1: "Composite & Front Doors in Hemel Hempstead",
+  },
+  {
+    path: "/front-doors-replacement-berkhamsted/",
+    title: "Front Door Replacement Berkhamsted | Composite Doors | Hertfordshire Doors",
+    description: "Upgrade your home with our front door replacement service in Berkhamsted. Quality composite doors from Hertfordshire Doors.",
+    h1: "Front Door Replacement in Berkhamsted",
+  },
+  {
+    path: "/front-doors-watford/",
+    title: "Front Doors Watford | Supplied & Fitted | Hertfordshire Doors",
+    description: "Enhance your home's entrance with our front doors in Watford. Hertfordshire Doors offers quality doors from top brands.",
+    h1: "Front Doors in Watford",
+  },
 ];
 
 export function routeMeta(path: string): Metadata {
