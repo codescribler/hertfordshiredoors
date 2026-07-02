@@ -93,6 +93,26 @@ export const ROUTES: RouteEntry[] = [
       "Unleash your creativity with a front door from Hertfordshire Doors. Transform your home with some of the best options in doors.",
     h1: "Doors we've recently fitted",
   },
+  {
+    path: "/brochures/",
+    title: "Door Brochures | Avantal, Endurance, Homeframe & More | Hertfordshire Doors",
+    description:
+      "Download our door brochures and gain access to the latest information on design trends, new products, and cost-saving solutions!",
+    h1: "Explore the possibilities from the best brands",
+  },
+  {
+    path: "/privacy-policy/",
+    title: "Privacy Policy | Hertfordshire Doors",
+    description: "Privacy Policy for the Hertfordshire Doors website.",
+    h1: "Privacy Policy",
+  },
+  {
+    path: "/door-designer/",
+    title: "Design Your Door Online | Door Designer | Hertfordshire Doors",
+    description:
+      "Design your perfect composite door online — pick the style, colour, glazing and hardware, and see exactly how it will look. Supplied and fitted across Hertfordshire.",
+    h1: "Design your door",
+  },
 ];
 
 export function routeMeta(path: string): Metadata {
