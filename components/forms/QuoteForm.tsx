@@ -19,19 +19,24 @@ export function QuoteForm({ sourcePage }: { sourcePage: string }) {
     setPending(true);
     setError(null);
     const fd = new FormData(e.currentTarget);
-    const res = await submitEnquiry({
-      name: String(fd.get("name") ?? ""),
-      phone: String(fd.get("phone") ?? ""),
-      email: String(fd.get("email") ?? ""),
-      message: String(fd.get("message") ?? "") || undefined,
-      company: String(fd.get("company") ?? "") || undefined,
-      sourcePage,
-    });
-    if (res.ok) {
-      trackQuoteSubmit();
-      router.push("/thank-you/");
-    } else {
-      setError(res.error);
+    try {
+      const res = await submitEnquiry({
+        name: String(fd.get("name") ?? ""),
+        phone: String(fd.get("phone") ?? ""),
+        email: String(fd.get("email") ?? ""),
+        message: String(fd.get("message") ?? "") || undefined,
+        company: String(fd.get("company") ?? "") || undefined,
+        sourcePage,
+      });
+      if (res.ok) {
+        trackQuoteSubmit();
+        router.push("/thank-you/");
+      } else {
+        setError(res.error);
+        setPending(false);
+      }
+    } catch {
+      setError("Something went wrong sending your enquiry. Please call us on 07786 556885.");
       setPending(false);
     }
   }

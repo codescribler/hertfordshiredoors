@@ -58,24 +58,34 @@ export const sendEmail = internalAction({
       console.error("RESEND_API_KEY not set — enquiry saved but email not sent");
       return;
     }
-    const res = await fetch("https://api.resend.com/emails", {
-      method: "POST",
-      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-      body: JSON.stringify({
-        from: "Hertfordshire Doors <enquiries@hertfordshiredoors.co.uk>",
-        to: ["hello@hertfordshiredoors.co.uk"],
-        reply_to: a.email,
-        subject: `New website enquiry from ${a.name}`,
-        text: [
-          `Name: ${a.name}`,
-          `Phone: ${a.phone}`,
-          `Email: ${a.email}`,
-          `Page: ${a.sourcePage}`,
-          "",
-          a.message || "(no message)",
-        ].join("\n"),
-      }),
-    });
+    let res: Response;
+    try {
+      res = await fetch("https://api.resend.com/emails", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+        body: JSON.stringify({
+          from: "Hertfordshire Doors <enquiries@hertfordshiredoors.co.uk>",
+          to: ["hello@hertfordshiredoors.co.uk"],
+          reply_to: a.email,
+          subject: `New website enquiry from ${a.name}`,
+          text: [
+            `Name: ${a.name}`,
+            `Phone: ${a.phone}`,
+            `Email: ${a.email}`,
+            `Page: ${a.sourcePage}`,
+            "",
+            a.message || "(no message)",
+          ].join("\n"),
+        }),
+      });
+    } catch (err) {
+      if (a.attempt < 3) {
+        await ctx.scheduler.runAfter(60_000 * a.attempt, internal.enquiries.sendEmail, {
+          ...a, attempt: a.attempt + 1,
+        });
+      }
+      throw new Error(`Resend fetch failed (attempt ${a.attempt}): ${err instanceof Error ? err.message : String(err)}`);
+    }
     if (!res.ok) {
       const body = await res.text();
       if (a.attempt < 3) {

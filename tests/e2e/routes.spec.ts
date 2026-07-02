@@ -13,6 +13,8 @@ for (const route of ROUTES) {
     expect(ld.some((s) => s.includes("HomeAndConstructionBusiness"))).toBe(true);
     if (route.noindex) {
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+    } else {
+      await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(0);
     }
   });
 }
