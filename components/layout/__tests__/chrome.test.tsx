@@ -14,7 +14,7 @@ describe("Footer", () => {
   });
   it("designer CTA points at /door-designer/", () => {
     render(<Footer />);
-    const cta = screen.getAllByRole("link", { name: "Design your door" })[0];
+    const cta = screen.getByRole("link", { name: "Design your door" });
     expect(cta.getAttribute("href")).toBe("/door-designer");
   });
 });
